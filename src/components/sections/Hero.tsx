@@ -17,13 +17,14 @@ export function Hero() {
   );
 
   return (
-    <section className="relative min-h-[100svh] overflow-hidden">
-      {/* Background tint */}
-      <div className="absolute inset-0 bg-[var(--color-stone)]" />
+    <section className="relative overflow-hidden">
 
-      <div className="grid min-h-[100svh] grid-cols-1 md:grid-cols-2">
+      <div className="grid grid-cols-1 md:grid-cols-2 min-h-screen">
+
+
         {/* Left editorial copy */}
-        <div className="relative z-10 flex flex-col justify-center px-6 py-24 md:pl-12 md:pr-10">
+        <div className="relative z-10 flex flex-col justify-center px-6 py-16 md:pl-12 md:pr-10">
+
           <div className="max-w-xl">
             <div className="text-[12px] font-semibold uppercase tracking-[0.22em] text-[var(--color-charcoal)]">
               Editorial Homes, Modern Experience
@@ -72,7 +73,7 @@ export function Hero() {
         </div>
 
         {/* Right full-bleed parallax image */}
-        <div className="relative md:min-h-[100svh]">
+        <div className="relative min-h-[400px]">
           <motion.div
             style={{ willChange: "transform", ...(prefersReducedMotion ? {} : { y: translateY }) }}
             className="absolute inset-0"
@@ -86,8 +87,9 @@ export function Hero() {
             />
           </motion.div>
 
-          <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-stone)]/0 via-[var(--color-stone)]/0 to-[var(--color-stone)]/60" />
+          <div className="absolute inset-0 bg-gradient-to-t from-transparent via-transparent to-[var(--color-stone)]/60" />
         </div>
+
       </div>
 
       {/* Scroll indicator */}

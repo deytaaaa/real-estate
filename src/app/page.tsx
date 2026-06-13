@@ -10,10 +10,11 @@ import { ScrollToTop } from "@/components/ui/ScrollToTop";
 
 export default function Home() {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen p-0 m-0 flex flex-col">
       <Navbar />
-      <main>
+      <main className="p-0 m-0">
         <Hero />
+
         <FeaturedProperties />
         <Stats />
         <HowItWorks />
@@ -26,4 +27,5 @@ export default function Home() {
 
   );
 }
+
 
