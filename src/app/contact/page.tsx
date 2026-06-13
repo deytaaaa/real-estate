@@ -40,8 +40,8 @@ export default function ContactPage() {
     <div className="flex min-h-screen flex-col">
       <Navbar />
 
-      <main className="flex-1 pt-24">
-        <section className="py-16">
+      <main className="flex-1">
+        <section className="pt-0 pb-16">
           <div className="mx-auto max-w-7xl px-6">
             <div className="grid gap-10 md:grid-cols-2 md:items-start">
               <div>

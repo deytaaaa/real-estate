@@ -22,8 +22,8 @@ export default function PropertiesPage() {
     <div className="flex min-h-screen flex-col">
       <Navbar />
 
-      <main className="flex-1 pt-24">
-        <section className="py-16">
+      <main className="flex-1">
+        <section className="pt-0 pb-16">
           <div className="mx-auto max-w-7xl px-6">
             <div>
               <div className="text-[12px] font-semibold uppercase tracking-[0.22em] text-[var(--color-charcoal)]">

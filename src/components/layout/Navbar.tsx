@@ -16,8 +16,6 @@ const navItems = [
 export function Navbar() {
   const [open, setOpen] = useState(false);
 
- 
-
   return (
     <header className="w-full">
       <div
@@ -61,18 +59,16 @@ export function Navbar() {
           </Button>
         </div>
 
-        <div className="md:hidden">
-          <button
-            type="button"
-            onClick={() => setOpen((v) => !v)}
-            className="inline-flex h-10 w-10 items-center justify-center border border-black/10 bg-white/70"
-            aria-label="Open menu"
-          >
-            <span className="block h-[2px] w-5 bg-[var(--color-ink)]" />
-            <span className="block h-[2px] w-5 bg-[var(--color-ink)] mt-1" />
-            <span className="block h-[2px] w-5 bg-[var(--color-ink)] mt-1" />
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={() => setOpen((v) => !v)}
+          className="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-[5px]"
+          aria-label="Open menu"
+        >
+          <span className="block h-[2px] w-6 bg-[var(--color-ink)] rounded-full transition-all" />
+          <span className="block h-[2px] w-6 bg-[var(--color-ink)] rounded-full transition-all" />
+          <span className="block h-[2px] w-6 bg-[var(--color-ink)] rounded-full transition-all" />
+        </button>
       </div>
 
       <AnimatePresence>
